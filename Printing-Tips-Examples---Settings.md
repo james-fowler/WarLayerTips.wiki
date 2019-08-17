@@ -1,1 +1,0 @@
-Examples of parts printed at different settings
