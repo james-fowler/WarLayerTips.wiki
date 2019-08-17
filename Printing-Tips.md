@@ -10,3 +10,18 @@ That said, there are reasons you might choose to adjust things a bit.  In a perf
 * foolproof, 100% reliable printing
 
 Because WarLayer parts are specifically designed and optimized for support free FDM printing, you get a real head start on the last two, although the others don't get along well.  Higher quality and detail usually means longer print times.   Reducing filament use often results in weaker parts.   You'll need to make some choices for settings based on your priorities.
+
+You can see pictures demonstrating the results from different settings on the [Example Settings page](Example-Settings).
+
+## Layer Height : Quality vs Quantity
+
+Both the resulting level of detail and the time it takes to print are directly tied to layer height.  More (smaller) layers mean more detail and higher quality.  But the amount of time to print each layer doesn't change much (and actually sometimes increases if you want the very best quality possible),  so more layers means longer print time. 
+
+## Material use : Strength vs Cost
+
+...
+
+## Reliability 
+
+...
+
