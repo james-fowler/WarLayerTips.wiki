@@ -1,5 +1,5 @@
 
-Unlike the majority of printable 3D source files out there, WarLayer parts will typically "just work" without supports or any need for finicky settings in your slicer.  You don't need supports and you very rarely *need* to change from the default settings.
+Unlike the majority of printable 3D source files out there, WarLayer parts will typically "just work" in most FDM printers  without supports or any need for finicky settings in your slicer.  You don't need supports and you very rarely *need* to change from the default settings.  (Note that this is for **FDM** printers, [resin is trickier](Resin-Tips))
 
 That said, there are reasons you might choose to adjust things a bit.  In a perfect world, we could have it all: 
 * highest possible print quality
