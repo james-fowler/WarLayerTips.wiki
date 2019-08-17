@@ -1,7 +1,7 @@
 # Printers used in example images
 
-## James Fowler - [PowerSpec I3 Duplicator +](#jbf-i3)
-
+##  [I3+](#jbf-i3)
+James Fowler, PowerSpec I3 Duplicator +
 Wanhao I3 clone from MicroCenter, modified with
 
 * MicroSwiss hotend
@@ -9,4 +9,5 @@ Wanhao I3 clone from MicroCenter, modified with
 * diaganol Z-axis brace
 * ...
 
-## James Fowler - [Anycubic Photon](#jbf-photon)
+## [Photon](#jbf-photon)
+James Fowler, - Anycubic Photon
