@@ -1,14 +1,17 @@
 Example settings an pictures of results, printing 2x1-tips on printing **2x1-wall-industrial-frame-closed.stl** ... 
 
 
-| Sample        | Printer | Layer Height           | Adaptive | Adhesion | Rotation | Notes   |
-| ------------- |:---------:|:-------------:| -----:| -----:| -----:|---------------------:|
-| A0      | [I3+](Example-Printers#jbf-i3) | 0.15 | yes, ???  | ?? | ?? | |
-| A1      | [I3+](Example-Printers#jbf-i3) | 0.15 | 280  | raft | 30 | |
-| A2      | [I3+](Example-Printers#jbf-i3) | 0.20 | no  | brim | 30 | |
-| A3      | [I3+](Example-Printers#jbf-i3) | 0.15 | 280  | raft | 0 | |
-| A4      | [I3+](Example-Printers#jbf-i3) | 0.40 | no  | brim | 0 | |
-| A5      | [I3+](Example-Printers#jbf-i3) | 0.06 | no  | raft | 30 | |
+| Sample | Time | Material | Printer | Layer Height | Infill | Adaptive  | Adhesion | Rotation | Filament | Notes   |
+| ------ | ----- |:---------:|:-------------:| -----:| -----:| -----:| -----:| -----:| -----:| ---------------------:|
+| A0      | ?h?m | ? | [I3+](Example-Printers#jbf-i3) | 0.15 | ?% | yes, ???  | ?? | ?? | Inland PLA | |
+| A1      | 3h14m | 9.17 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 30 | Inland PLA | |
+| A2      | 2h3m | 6.89 | [I3+](Example-Printers#jbf-i3) | 0.20 | ?% | no  | brim | 30 | Inland PLA | |
+| A3      | 2h52m | 8.84 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 0 | Inland PLA | Ironing top |
+| A4      | 1h4m | 6.95 | [I3+](Example-Printers#jbf-i3) | 0.40 | 20% | no  | brim | 0 | Inland PLA | |
+| A5      | 7h19m | 7.33 | [I3+](Example-Printers#jbf-i3) | 0.06 | 20% | no  | raft | 30 | Inland PLA | |
+| A6      | 43m | 7.07 | [I3+](Example-Printers#jbf-i3) | 0.60 | ?% | no  | brim | 0 | Inland PLA | |
+| A7      | 1h3m | 6.85 | [I3+](Example-Printers#jbf-i3) | 0.40 | ?% | no  | brim | 0 | Inland PLA | |
+| P0      | ?h?m | ? | [Photon](Example-Printers#jbf-photon) | 50u  | ?% | no  | raft | 0 | Elegoo Gray resin | |
 
 ## A0
 0.15 with Adaptive Layers, threshold 420 
