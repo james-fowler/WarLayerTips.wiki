@@ -1,20 +1,12 @@
-tips on printing... 
 
-## A0
-0.15 with Adaptive Layers, threshold 420 
- ![A0 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A0_bottom.jpg?raw=true)
+Unlike the majority of printable 3D source files out there, WarLayer parts will typically "just work" without supports or any need for finicky settings in your slicer.  You don't need supports and you very rarely *need* to change from the default settings.
 
- ![A0 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A0_top.jpg?raw=true)
+That said, there are reasons you might choose to adjust things a bit.  In a perfect world, we could have it all: 
+* highest possible print quality
+* highest possible print speed
+* super strong parts
+* minimal cost (filament use)
+* no needs for special setup
+* foolproof, 100% reliable printing
 
-## A1
-0.15mm with Adaptive Layers, threshold 280, 30 degree rotation, raft 
- ![A1 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1_bottom.jpg?raw=true)
-
- ![A1 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1_top.jpg?raw=true)
-
-## A2
-0.2mm, 30 degree rotation, brim 
- ![A2 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A2_bottom.jpg?raw=true)
-
- ![A2 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A2_top.jpg?raw=true)
-
+Because WarLayer parts are specifically designed and optimized for support free FDM printing, you get a real head start on the last two, although the others don't get along well.  Higher quality and detail usually means longer print times.   Reducing filament use often results in weaker parts.   You'll need to make some choices for settings based on your priorities.
