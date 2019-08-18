@@ -35,19 +35,16 @@ The **2x1-wall-industrial-frame-closed.stl** was used for these tests.
 
 ## A0
 0.15 with Adaptive Layers, threshold 420 
- ![A0 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A0_bottom.jpg?raw=true)
-
- ![A0 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A0_top.jpg?raw=true)
+ ![A0](https:/WarLayerTips/blob/master/images/A0.JPG?raw=true)
 
 ## A1
 0.15mm with Adaptive Layers, threshold 280, 30 degree rotation, raft 
- ![A1 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1_bottom.jpg?raw=true)
-
- ![A1 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1_top.jpg?raw=true)
-
+ ![A1](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1.JPG?raw=true)
 ## A2
 0.2mm, 30 degree rotation, brim 
- ![A2 Bottom](https://github.com/james-fowler/WarLayerTips/blob/master/images/A2_bottom.jpg?raw=true)
+ ![A2](https://github.com/james-fowler/WarLayerTips/blob/master/images/A2.JPG?raw=true)
 
- ![A2 Top](https://github.com/james-fowler/WarLayerTips/blob/master/images/A2_top.jpg?raw=true)
+# A3
+ ![A3](blob/master/images/A3.JPG?raw=true)
+
 
