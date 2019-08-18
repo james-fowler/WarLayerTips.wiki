@@ -48,7 +48,7 @@ The **2x1-wall-industrial-frame-closed.stl** was used for these tests.
  ![A3](https://github.com/james-fowler/WarLayerTips/blob/master/images/A3.JPG?raw=true)
 
 ## A4
- ![A4](https://github.com/james-fowler/WarLayerTips/blob/master/images/A42.JPG?raw=true)
+ ![A4](https://github.com/james-fowler/WarLayerTips/blob/master/images/A4.JPG?raw=true)
 
 ## A5
  ![A5](https://github.com/james-fowler/WarLayerTips/blob/master/images/A5.JPG?raw=true)
