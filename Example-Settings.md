@@ -20,7 +20,7 @@ The **2x1-wall-industrial-frame-closed.stl** was used for these tests.
 | Sample | Time | Material | Printer | Layer Height | Infill | Adaptive  | Adhesion | Rotation | Filament | Notes   |
 | ------ | ----- |:---------:|:-------------:| -----:| -----:| -----:| -----:| -----:| -----:| ---------------------:|
 | [A0](Example-Settings/#a0) | ?h?m | ? | [I3+](Example-Printers#jbf-i3) | 0.15 | ?% | yes, ???  | ?? | ?? | Inland PLA | |
-| A1 | 3h14m | 9.17 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 30 | Inland PLA | |
+| [A1](#a1) | 3h14m | 9.17 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 30 | Inland PLA | |
 | A2 | 2h3m | 6.89 | [I3+](Example-Printers#jbf-i3) | 0.20 | ?% | no  | brim | 30 | Inland PLA | |
 | A3 | 2h52m | 8.84 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 0 | Inland PLA | Ironing top |
 | A4 | 1h4m | 6.95 | [I3+](Example-Printers#jbf-i3) | 0.40 | 20% | no  | brim | 0 | Inland PLA | |
