@@ -21,17 +21,17 @@ The **2x1-wall-industrial-frame-closed.stl** was used for these tests.
 | ------ | ----- |:---------:|:-------------:| -----:| -----:| -----:| -----:| -----:| -----:| ---------------------:|
 | [A0](Example-Settings/#a0) | ?h?m | ? | [I3+](Example-Printers#jbf-i3) | 0.15 | ?% | yes, ???  | ?? | ?? | Inland PLA | |
 | [A1](#a1) | 3h14m | 9.17 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 30 | Inland PLA | |
-| A2 | 2h3m | 6.89 | [I3+](Example-Printers#jbf-i3) | 0.20 | ?% | no  | brim | 30 | Inland PLA | |
-| A3 | 2h52m | 8.84 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 0 | Inland PLA | Ironing top |
-| A4 | 1h4m | 6.95 | [I3+](Example-Printers#jbf-i3) | 0.40 | 20% | no  | brim | 0 | Inland PLA | |
-| A5 | 7h19m | 7.33 | [I3+](Example-Printers#jbf-i3) | 0.06 | 20% | no  | raft | 30 | Inland PLA | |
-| A6 | 43m | 7.07 | [I3+](Example-Printers#jbf-i3) | 0.60 | ?% | no  | brim | 0 | Inland PLA | |
-| A7 | 1h3m | 6.85 | [I3+](Example-Printers#jbf-i3) | 0.40 | ?% | no  | brim | 0 | Inland PLA | |
-| A8 | 2h35m | 9.25 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 420  | raft | 30 | Inland PLA | |
-| A9 | 1h24m | 6.97 | [I3+](Example-Printers#jbf-i3) | 0.30 | 20% | no  | brim | 0 | Inland PLA | |
-| A10 | 2h28m | 7.65 | [I3+](Example-Printers#jbf-i3) | 0.15 | 20% | no  | raft | 30 | Inland PLA | |
-| A11 | 4h16m | 7.53 | [I3+](Example-Printers#jbf-i3) | 0.10 | 20% | no  | raft | 30 | Inland PLA | |
-| P0 | ?h?m | ? | [Photon](Example-Printers#jbf-photon) | 50u  | ?% | no  | raft | 0 | Elegoo Gray resin | |
+| [A2](Example-Settings/#a2) | 2h3m | 6.89 | [I3+](Example-Printers#jbf-i3) | 0.20 | ?% | no  | brim | 30 | Inland PLA | |
+| [A3](Example-Settings/#a3) | 2h52m | 8.84 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 280  | raft | 0 | Inland PLA | Ironing top |
+| [A4](Example-Settings/#a4) | 1h4m | 6.95 | [I3+](Example-Printers#jbf-i3) | 0.40 | 20% | no  | brim | 0 | Inland PLA | |
+| [A5](Example-Settings/#a5) | 7h19m | 7.33 | [I3+](Example-Printers#jbf-i3) | 0.06 | 20% | no  | raft | 30 | Inland PLA | |
+| [A6](Example-Settings/#a6) | 43m | 7.07 | [I3+](Example-Printers#jbf-i3) | 0.60 | ?% | no  | brim | 0 | Inland PLA | |
+| [A7](Example-Settings/#a7) | 1h3m | 6.85 | [I3+](Example-Printers#jbf-i3) | 0.40 | ?% | no  | brim | 0 | Inland PLA | |
+| [A8](Example-Settings/#a8) | 2h35m | 9.25 | [I3+](Example-Printers#jbf-i3) | 0.15 | 10% | 420  | raft | 30 | Inland PLA | |
+| [A9](Example-Settings/#a9) | 1h24m | 6.97 | [I3+](Example-Printers#jbf-i3) | 0.30 | 20% | no  | brim | 0 | Inland PLA | |
+| [A10](Example-Settings/#a10) | 2h28m | 7.65 | [I3+](Example-Printers#jbf-i3) | 0.15 | 20% | no  | raft | 30 | Inland PLA | |
+| [A11](Example-Settings/#a11) | 4h16m | 7.53 | [I3+](Example-Printers#jbf-i3) | 0.10 | 20% | no  | raft | 30 | Inland PLA | |
+| [P0](Example-Settings/#p0) | ?h?m | ? | [Photon](Example-Printers#jbf-photon) | 50u  | ?% | no  | raft | 0 | Elegoo Gray resin | |
 
 ## A0
 0.15 with Adaptive Layers, threshold 420 
