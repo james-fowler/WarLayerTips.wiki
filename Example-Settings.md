@@ -36,7 +36,7 @@ The **2x1-wall-industrial-frame-closed.stl** was used for these tests.
 ## A0
 0.15 with Adaptive Layers, threshold 420 
  ![A0](https://github.com/james-fowler/WarLayerTips/blob/master/images/A0.JPG)
- ![A0 primed](https://github.com/james-fowler/WarLayerTips/blob/master/images/pA0.JPGp)
+ ![A0 primed](https://github.com/james-fowler/WarLayerTips/blob/master/images/pA0.JPG)
 ## A1
 0.15mm with Adaptive Layers, threshold 280, 30 degree rotation, raft 
  ![A1](https://github.com/james-fowler/WarLayerTips/blob/master/images/A1.JPG?raw=true)
