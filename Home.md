@@ -2,6 +2,10 @@ Welcome to the WarLayerTips wiki!
 
 This Wiki is for tips on choosing, printing, painting, using, and otherwise enjoying parts from Andrew Askedall's [War Layer](https://warlayer.com/) 4.0.
 
-This is still very much a work in progress, blah blah blah....
+* [Tips on setting up your printer for WarLayer](Printing-Tips)
+* [Tips on painting WarLayer pieces](Painting-Tips)
+* [Example Layouts](Layouts)
+* [Links to other resources](Resource-Links)
 
-[Tips on setting up your printer for WarLayer](Printing-Tips)
+
+This is still very much a work in progress.  It is currently hosted on GitHub because that was a quick easy way to get started, but it may move...
