@@ -1,6 +1,4 @@
-Here is a collection of example settings with pictures of results.
-
-The **2x1-wall-industrial-frame-closed.stl** was used for these tests. 
+This is a collection of example settings with pictures (raw and primed) of **2x1-wall-industrial-frame-closed.stl** printed at each of the settings. 
 
 ## Key to columns in the table
 
