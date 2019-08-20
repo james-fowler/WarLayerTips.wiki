@@ -3,7 +3,7 @@ This is a collection of example settings with pictures (raw and primed) of **2x1
 ## Key to columns in the table
 
 * Sample : the tag / identifier for the piece printed
-* Time : the **_estimated_** time (in hours and minutes) according to the slicer (Cura 4.2.1).  Cura's estimates are sometimes off a bit - unfortunately I don't have a convenient way (yet) to capture the actual time
+* Time : the **_estimated_** time (in hours and minutes) according to the slicer (Cura 4.2.1).  [Cura's estimates](Cura-Time) are sometimes off a bit - unfortunately I don't have a convenient way (yet) to capture the actual time
 * Material : the  **_estimated_** amount of material used (in meters for filament)
 * Printer : printer used for the test
 * Layer Height : configured layer height (actual layer heights can vary if Adaptive is enabled)
