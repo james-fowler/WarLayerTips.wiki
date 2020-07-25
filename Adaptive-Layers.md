@@ -1,4 +1,5 @@
 Notes on Adaptive Layers
+ * In my experience, the Maximum Variation, Step Size, and Topography Size are the most important settings.  Say you want your finest layers to be 0.12 - you can use 0.2 layers with a Maximum Variation of 0.08.   FWIW I've never seen it use smaller layers than (layer size - Maximum Variation), but it sometimes goes bigger than (layer size + Maximum Variation).   I usually use 0.2 for step size.   Depending on the model I might bump Topography Size up a bit (say around 0.4), otherwise with detailed models almost all the layers end up at the minimum (layer size - Max Variation).    Also, in Cura Preview, you can select View Type "Layer view", then Color Scheme "Layer Thickness" to get an idea of how Adaptive Layers is slicing things up.
 
 * The Adaptive Layers Threshold can make a significant difference - in general the lower the value, the more detail - and the longer the print time (although it still should be much faster than, say, straight 0.06 layers all the way through)
   - Default (as of Cura 4.2.1) is 200, but Warlayer can print well with much higher thresholds (280, 420, ...)
